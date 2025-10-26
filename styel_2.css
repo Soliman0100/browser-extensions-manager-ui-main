@@ -1,0 +1,82 @@
+:root {
+  --bg: var(--Neutral-800);
+  --header-bg: var(--Neutral-900);
+  --text: var(--Neutral-0);
+  --text-sub: var(--Neutral-300);
+  --card-bg: var(--Neutral-900);
+  --card-border: var(--Neutral-600);
+  --button-bg: var(--Neutral-900);
+  --button-border: var(--Neutral-600);
+  --button-hover: var(--Red-700);
+  --toggle-bg: var(--Neutral-300);
+  --toggle-knob: var(--Neutral-0);
+}
+body.light {
+  --bg: var(--Neutral-0);
+  --header-bg: var(--Neutral-200);
+  --text: var(--Neutral-900);
+  --text-sub: var(--Neutral-700);
+  --card-bg: var(--Neutral-100);
+  --card-border: var(--Neutral-300);
+  --button-bg: var(--Neutral-100);
+  --button-border: var(--Neutral-700);
+  --button-hover: var(--Red-500);
+  --toggle-bg: var(--Dark-Gradient);
+  --toggle-knob: var(--Neutral-200);
+}
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  transition: .4s;
+}
+
+header {
+  background-color: var(--header-bg);
+  transition: .4s;
+}
+
+.extensions-list h1 {
+  color: var(--text);
+}
+
+ul li button {
+  background-color: var(--button-bg);
+  border-color: var(--button-border);
+  color: var(--text);
+}
+
+ul li button:hover {
+  background-color: var(--button-hover);
+}
+
+.activet {
+  background-color: var(--button-hover);
+  color: var(--text);
+}
+
+.container .box {
+  border-color: var(--card-border);
+  background-color: var(--card-bg);
+  transition: .4s;
+}
+
+.container .up p {
+  color: var(--text-sub);
+}
+
+.toggle-switch {
+  background-color: var(--toggle-bg);
+}
+
+.toggle-switch::before {
+  background-color: var(--toggle-knob);
+}
+
+/* ================== */
+.toggle-checkbox:checked + .toggle-switch {
+  background-color: var(--button-hover);
+}
+
+.toggle-checkbox:checked + .toggle-switch::before {
+  left: 66%;
+}
